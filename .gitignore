@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.manifest
+*.spec
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# dotenv
+.env
+.env.*
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Token and secrets
+*.json
+!ebay_tokens.json
+
+# Logs
+*.log
+
+# Misc
+*.bak
+*.tmp
+*.swp
+
+# Ignore test output
+htmlcov/
+coverage.xml
+*.cover
+
+# Ignore system files
+Thumbs.db
